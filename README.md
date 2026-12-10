@@ -15,3 +15,7 @@ TanStack Start, Supabase, TypeScript. Multi-tenant: each agency gets its own lea
 ## Status
 
 Currently in private access. The source code is private; this repository is the public product overview.
+
+## Request access
+
+OVA RADAR is in private access. To ask for an account or a short walkthrough, email contact@ovamarcom.tech, or visit https://ovamarcom.tech.
